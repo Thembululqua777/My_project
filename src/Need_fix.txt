@@ -1,0 +1,7 @@
+_Add image preview to register pages
+_Add image preview to My account page
+_Make the color of placeholder toggle between text-gray-500 opacity-100 and white
+_Fix the preview problem in add_new_product (deselect dont make the preview image dissapear)
+_Re-add label to inputs
+_Add city address to customer registration page
+_UPDATE: no need to make toggle placeholder, just view and edit it a bit
